@@ -14,9 +14,9 @@ A cap, a sponge, a raincoat. Boring things get scrolled past. Shopee Play turns 
 
 ### Pitch deck
 
-[**▶ View the slides**](https://raw.githack.com/frankiekyt/Team_Bridge/main/pitch/index.html) · [**PDF**](pitch/Shopee-Play-pitch.pdf) · [Script](pitch/script.txt) · [FAQ](pitch/faq.txt)
+[**▶ View the slides**](https://raw.githack.com/jvloo/Shopee_Play/main/pitch/index.html) · [**PDF**](pitch/Shopee-Play-pitch.pdf) · [Script](pitch/script.txt) · [FAQ](pitch/faq.txt)
 
-[![Shopee Play pitch deck](pitch/cover.jpg)](https://raw.githack.com/frankiekyt/Team_Bridge/main/pitch/index.html)
+[![Shopee Play pitch deck](pitch/cover.jpg)](https://raw.githack.com/jvloo/Shopee_Play/main/pitch/index.html)
 
 <details><summary>All slides</summary>
 
@@ -53,7 +53,7 @@ The seller picks a product and says an idea out loud, or taps one. About 45 seco
 Requires **Node.js 24+**.
 
 ```sh
-gh repo clone frankiekyt/Team_Bridge
+gh repo clone jvloo/Shopee_Play
 cd Team_Bridge/submission
 npm install && npx playwright install chromium
 echo "OPENAI_API_KEY=sk-..." > .env
